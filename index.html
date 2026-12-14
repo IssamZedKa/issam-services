@@ -50,7 +50,16 @@
   .card:nth-child(4){animation-delay:.24s}.card:nth-child(5){animation-delay:.32s}
   .card:nth-child(6){animation-delay:.40s}.card:nth-child(7){animation-delay:.48s}
   .card:nth-child(8){animation-delay:.56s}.card:nth-child(9){animation-delay:.64s}
-  .hero{grid-column:span 3;padding:44px}
+  .hero{grid-column:span 2;padding:44px}
+  .photo-card{padding:0;overflow:hidden;position:relative;min-height:340px}
+  .photo-card img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+  .photo-card:hover img{transform:scale(1.04)}
+  .signature{
+    position:absolute;left:22px;bottom:14px;font-size:44px;color:#fff;
+    font-family:"Brush Script MT","Segoe Script",cursive;transform:rotate(-4deg);
+    text-shadow:0 4px 24px rgba(0,0,0,.65);pointer-events:none;
+  }
+  .signature span{color:var(--green)}
   .badge{
     display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--green);
     border:1px solid rgba(149,224,122,.35);border-radius:999px;padding:6px 14px;margin-bottom:22px;
@@ -122,6 +131,11 @@
         <a class="btn" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Start a project</a>
         <a class="btn ghost" href="#services">See services</a>
       </div>
+    </section>
+
+    <section class="card photo-card">
+      <img src="issam.jpg" alt="Issam — Shopify &amp; e-commerce specialist">
+      <div class="signature">Issam<span>.</span></div>
     </section>
 
     <section class="card stat">
