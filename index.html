@@ -54,10 +54,12 @@
   .photo-card{padding:0;overflow:hidden;position:relative;min-height:340px}
   .photo-card img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
   .photo-card:hover img{transform:scale(1.04)}
+  .photo-card::after{content:"";position:absolute;inset:auto 0 0 0;height:42%;
+    background:linear-gradient(to top,rgba(10,11,14,.82),transparent);pointer-events:none}
   .signature{
     position:absolute;left:22px;bottom:14px;font-size:44px;color:#fff;
     font-family:"Brush Script MT","Segoe Script",cursive;transform:rotate(-4deg);
-    text-shadow:0 4px 24px rgba(0,0,0,.65);pointer-events:none;
+    text-shadow:0 4px 24px rgba(0,0,0,.65);pointer-events:none;z-index:2;
   }
   .signature span{color:var(--green)}
   .badge{
