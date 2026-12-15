@@ -1,246 +1,113 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Issam — Shopify, E-commerce &amp; Customer Service Specialist</title>
-<meta name="description" content="Shopify product listings, Arabic product descriptions, SEO, product photo editing and remote English/Arabic customer service. 4+ years of sales, customer service and e-commerce experience.">
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Issam — ZedKa Automation | AI Automation for Shopify &amp; Business</title>
+<meta name="description" content="ZedKa Automation by Issam: AI automation for Shopify stores and businesses — WhatsApp orders, customer replies, listings and workflows. 4+ years e-commerce experience, English and Arabic, live demos.">
+<meta property="og:type" content="website"><meta property="og:title" content="Issam — ZedKa Automation"><meta property="og:description" content="AI automation for Shopify &amp; business. See live demos, clear services and pricing."><meta property="og:url" content="https://issamzedka.github.io/issam-services/"><meta property="og:image" content="https://issamzedka.github.io/issam-services/issam.jpg"><meta name="twitter:card" content="summary_large_image">
 <style>
-  :root{
-    --bg:#0a0b0e; --card:#14161c; --card2:#191c24; --line:rgba(255,255,255,.08);
-    --text:#f4f5f7; --muted:#9aa1b1; --green:#95e07a; --green2:#5fb84e;
-    --radius:24px;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
-    background:
-      radial-gradient(900px 500px at 85% -10%, rgba(149,224,122,.14), transparent 60%),
-      radial-gradient(700px 500px at -10% 30%, rgba(90,140,255,.10), transparent 60%),
-      var(--bg);
-    color:var(--text); line-height:1.55; -webkit-font-smoothing:antialiased;
-  }
-  .wrap{max-width:1120px;margin:0 auto;padding:28px 20px 64px}
-  nav{display:flex;justify-content:space-between;align-items:center;padding:6px 2px 26px}
-  .logo{font-weight:800;font-size:20px;letter-spacing:-.02em}
-  .logo span{color:var(--green)}
-  .nav-links{display:flex;gap:22px;align-items:center}
-  .nav-links a{color:var(--muted);text-decoration:none;font-size:15px;transition:color .25s}
-  .nav-links a:hover{color:var(--text)}
-  .nav-links a.btn,.nav-links a.btn:hover{color:#0c1408}
-  .btn{
-    display:inline-block;background:var(--green);color:#0c1408;font-weight:700;
-    padding:12px 22px;border-radius:999px;text-decoration:none;font-size:15px;
-    transition:transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s;
-    box-shadow:0 8px 30px rgba(149,224,122,.22);
-  }
-  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(149,224,122,.32)}
-  .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line);box-shadow:none}
-  .btn.ghost:hover{border-color:rgba(255,255,255,.25)}
-  .bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .card{
-    background:linear-gradient(160deg,var(--card2),var(--card));
-    border:1px solid var(--line);border-radius:var(--radius);padding:28px;
-    transition:transform .35s cubic-bezier(.2,.8,.2,1), border-color .35s;
-    opacity:0;transform:translateY(18px);animation:rise .8s cubic-bezier(.2,.8,.2,1) forwards;
-  }
-  .card:hover{transform:translateY(-4px);border-color:rgba(149,224,122,.35)}
-  @keyframes rise{to{opacity:1;transform:translateY(0)}}
-  .card:nth-child(2){animation-delay:.08s}.card:nth-child(3){animation-delay:.16s}
-  .card:nth-child(4){animation-delay:.24s}.card:nth-child(5){animation-delay:.32s}
-  .card:nth-child(6){animation-delay:.40s}.card:nth-child(7){animation-delay:.48s}
-  .card:nth-child(8){animation-delay:.56s}.card:nth-child(9){animation-delay:.64s}
-  .hero{grid-column:span 2;padding:44px}
-  .photo-card{padding:0;overflow:hidden;position:relative;min-height:340px}
-  .photo-card img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-  .photo-card:hover img{transform:scale(1.04)}
-  .photo-card::after{content:"";position:absolute;inset:auto 0 0 0;height:42%;
-    background:linear-gradient(to top,rgba(10,11,14,.82),transparent);pointer-events:none}
-  .signature{
-    position:absolute;left:22px;bottom:14px;font-size:44px;color:#fff;
-    font-family:"Brush Script MT","Segoe Script",cursive;transform:rotate(-4deg);
-    text-shadow:0 4px 24px rgba(0,0,0,.65);pointer-events:none;z-index:2;
-  }
-  .signature span{color:var(--green)}
-  .badge{
-    display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--green);
-    border:1px solid rgba(149,224,122,.35);border-radius:999px;padding:6px 14px;margin-bottom:22px;
-  }
-  .dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
-  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-  h1{font-size:clamp(38px,5.4vw,62px);line-height:1.05;letter-spacing:-.03em;font-weight:800}
-  h1 .accent{color:var(--green)}
-  .hero p{color:var(--muted);font-size:18px;max-width:560px;margin:20px 0 30px}
-  .hero .actions{display:flex;gap:14px;flex-wrap:wrap}
-  .stat{display:flex;flex-direction:column;justify-content:center}
-  .stat .num{font-size:52px;font-weight:800;letter-spacing:-.03em;color:var(--green)}
-  .stat .label{color:var(--muted);font-size:15px;margin-top:4px}
-  .wide{grid-column:span 2}
-  .full{grid-column:span 4}
-  h2{font-size:22px;letter-spacing:-.02em;margin-bottom:10px}
-  .card p{color:var(--muted);font-size:15.5px}
-  .icon{
-    width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;
-    background:rgba(149,224,122,.12);color:var(--green);margin-bottom:18px;
-  }
-  .icon svg{width:24px;height:24px}
-  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-  .tag{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 12px} .price{font-size:34px;font-weight:800;letter-spacing:-.03em;color:var(--green);margin:14px 0 4px} .price span{font-size:14px;font-weight:600;color:var(--muted);letter-spacing:0} .service-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px} .demo-links{margin-top:16px;font-size:14px;color:var(--muted);line-height:1.9} .demo-links a{color:var(--text);text-decoration:none;border-bottom:1px solid rgba(149,224,122,.45)} .demo-links a:hover{color:var(--green)}
-  .process{grid-column:span 4}
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:8px}
-  .exp-steps{grid-template-columns:repeat(3,1fr)}
-  .step .n{font-size:14px;font-weight:800;color:var(--green);margin-bottom:8px}
-  .step h3{font-size:17px;margin-bottom:6px}
-  .step p{font-size:14.5px}
-  .cta{grid-column:span 4;text-align:center;padding:52px 28px;
-    background:linear-gradient(150deg,rgba(149,224,122,.16),var(--card) 55%)}
-  .cta h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.02em}
-  .cta p{max-width:520px;margin:12px auto 28px;font-size:16.5px}
-  footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
-    color:var(--muted);font-size:14px;padding:30px 4px 0}
-  footer a{color:var(--muted);text-decoration:none}
-  footer a:hover{color:var(--green)}
-  @media(max-width:860px){
-    .bento{grid-template-columns:repeat(2,1fr)}
-    .hero{grid-column:span 2;padding:34px 28px}
-    .process,.cta,.full{grid-column:span 2}
-    .steps,.exp-steps{grid-template-columns:repeat(2,1fr)}
-    .nav-links a:not(.btn){display:none}
-  }
-  @media(max-width:520px){
-    .bento{grid-template-columns:1fr}
-    .hero,.wide,.process,.cta,.full{grid-column:span 1}
-    .steps,.exp-steps{grid-template-columns:1fr}
-  }
-</style>
-</head>
-<body>
-<div class="wrap">
-  <nav>
-    <div class="logo">Issam<span>.</span></div>
-    <div class="nav-links">
-      <a href="#services">Services</a>
-      <a href="#process">Process</a>
-      <a href="https://github.com/IssamZedKa" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Work with me</a>
-    </div>
-  </nav>
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}html,body{max-width:100%;overflow-x:hidden}
+:root{--bg:#07110c;--panel:#0d1f15;--panel2:#10281a;--line:#1e4630;--text:#f2f8f3;--muted:#a9c4b2;--accent:#2ee06f;--gold:#f4c95d}
+body{margin:0;background:radial-gradient(900px 500px at 85% -10%,rgba(46,224,111,.18),transparent 60%),linear-gradient(180deg,#07110c,#0a1d13);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:var(--accent)}img{max-width:100%;display:block}.wrap{width:min(1140px,calc(100% - 32px));margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(7,17,12,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
+.logo{font-weight:900;color:var(--text);text-decoration:none;font-size:1.15rem}.logo span{color:var(--accent)}
+.links{display:flex;gap:16px;flex-wrap:wrap}.links a{color:var(--muted);text-decoration:none;font-weight:700}.links a:hover{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#04140a!important;font-weight:900;text-decoration:none;padding:12px 20px;border-radius:999px;border:1px solid var(--accent)}
+.btn.ghost{background:transparent;color:var(--accent)!important}
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:28px;align-items:center;padding:52px 0 34px}
+.eyebrow{color:var(--accent);font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.02;margin:10px 0 16px}h1 span{color:var(--accent)}
+.lead{color:var(--muted);font-size:1.12rem;max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.photo{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--panel)}.photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0 42px}.stat,.card{background:rgba(13,31,21,.92);border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0}
+.stat b{font-size:1.55rem;display:block;color:var(--accent)}.stat span{color:var(--muted);font-size:.92rem}
+section{padding:34px 0}h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:6px 0 10px}.sub{color:var(--muted);max-width:760px;margin:0 0 22px}
+.journey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.journey .n{color:var(--gold);font-weight:900}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card h3{margin:4px 0 8px;font-size:1.25rem}.card p{color:var(--muted);margin:0 0 14px}.price{font-size:1.8rem;font-weight:900;color:var(--accent)}.price small{font-size:.9rem;color:var(--muted);font-weight:700}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.tag{border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:#dfffe9;font-size:.85rem}
+ul{color:var(--muted);padding-left:20px;margin:10px 0}li{margin:6px 0}
+.case{border-color:rgba(244,201,93,.55);background:linear-gradient(135deg,rgba(244,201,93,.10),rgba(13,31,21,.95))}
+.group{margin:28px 0 14px;color:var(--gold);font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
+.demo h3{font-size:1.08rem}.demo a{font-weight:900;text-decoration:none}.demo a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;background:rgba(13,31,21,.92);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:block;overflow-x:auto}
+th,td{padding:14px;text-align:left;border-bottom:1px solid var(--line);min-width:130px}th{color:var(--accent)}td{color:var(--muted)}td:first-child{color:var(--text);font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.steps .n{width:36px;height:36px;border-radius:50%;background:var(--accent);color:#04140a;font-weight:900;display:grid;place-items:center}
+.cta{text-align:center;background:linear-gradient(135deg,rgba(46,224,111,.16),rgba(13,31,21,.95));border:1px solid var(--line);border-radius:24px;padding:38px 22px;margin:34px 0}
+footer{border-top:1px solid var(--line);color:var(--muted);padding:26px 0 40px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){.hero,.grid2{grid-template-columns:minmax(0,1fr)}.stats,.journey,.grid3,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.photo{max-width:420px}}
+@media(max-width:540px){.stats,.journey,.grid3,.steps{grid-template-columns:minmax(0,1fr)}.links{gap:10px;font-size:.92rem}.hero{padding-top:34px}.btn{width:100%;text-align:center}nav .btn{width:auto}}
+</style></head><body>
+<nav><div class="wrap"><a class="logo" href="#top">Issam<span>.</span> ZedKa Automation</a><div class="links"><a href="#services">Services</a><a href="#work">Live work</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#about">About</a></div><a class="btn" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Work with me</a></div></nav>
+<main class="wrap" id="top">
+<header class="hero"><div>
+<div class="eyebrow">AI automation · Shopify · English &amp; Arabic</div>
+<h1>Less manual work.<br><span>More orders handled.</span></h1>
+<p class="lead">I’m Issam, founder of <strong>ZedKa Automation</strong>. I build practical AI workflows for Shopify stores and businesses — WhatsApp orders, customer replies, product listings and follow-ups — backed by 4+ years in sales, customer service and e-commerce in Morocco and Dubai.</p>
+<div class="actions"><a class="btn" href="#services">Choose a service</a><a class="btn ghost" href="#work">See live demos</a></div>
+</div><div class="photo"><img src="issam.jpg" alt="Issam — AI automation and e-commerce specialist"></div></header>
 
-  <main class="bento">
-    <section class="card hero">
-      <div class="badge"><span class="dot"></span> Available for new projects</div>
-      <h1>Shopify stores that are <span class="accent">ready to sell.</span></h1>
-      <p>I'm Issam, a Shopify, e-commerce &amp; customer service specialist from Casablanca. I help store owners launch clean, optimized product listings — in English and Arabic — and support their customers with calm, professional service.</p>
-      <div class="actions">
-        <a class="btn" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Start a project</a>
-        <a class="btn ghost" href="#services">See services</a>
-      </div>
-    </section>
+<div class="stats"><div class="stat"><b>4+ years</b><span>Sales, support &amp; e-commerce</span></div><div class="stat"><b>16</b><span>Live demos you can try</span></div><div class="stat"><b>EN + AR</b><span>Customer-ready workflows</span></div><div class="stat"><b>529</b><span>Products in Lumière case study</span></div></div>
 
-    <section class="card photo-card">
-      <img src="issam.jpg" alt="Issam — Shopify &amp; e-commerce specialist">
-      <div class="signature">Issam<span>.</span></div>
-    </section>
+<section aria-label="Start here"><div class="eyebrow">Start here</div><h2>Three clear steps</h2><p class="sub">No confusion: pick the outcome you need, check real proof, then order the package that fits.</p>
+<div class="journey"><div class="card"><div class="n">1 — CHOOSE</div><h3>Pick a service</h3><p>Shopify automation, general business automation, listings, or Arabic descriptions.</p><a href="#services">View services →</a></div>
+<div class="card"><div class="n">2 — CHECK PROOF</div><h3>Try live demos</h3><p>Open the store and tools below. They run in your browser — no sign-up.</p><a href="#work">View live work →</a></div>
+<div class="card"><div class="n">3 — ORDER</div><h3>Start on Fiverr</h3><p>Clear packages, delivery times and requirements. Message me first if unsure.</p><a href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Order on Fiverr →</a></div></div></section>
 
-    <section class="card stat">
-      <div class="num">4+</div>
-      <div class="label">years across sales, customer service &amp; e-commerce</div>
-    </section>
+<section id="services"><div class="eyebrow">Services</div><h2>What I can build for you</h2><p class="sub">Four current services. AI automation is the main focus; Shopify operations experience is what makes the workflows practical.</p>
+<div class="grid2">
+<article class="card"><div class="price">$40 <small>from · Fiverr</small></div><h3>Shopify AI Automation</h3><p>Workflows for your store: WhatsApp order handling, abandoned-cart follow-up drafts, customer-reply drafts, low-stock alerts and AI product content.</p><ul><li>Basic: 2 workflows + 10 SEO product texts — $40 / 3 days</li><li>Standard: 4 workflows + 25 texts — $90 / 5 days</li><li>Premium: 7 workflows + 50 texts — $180 / 7 days</li></ul><div class="tags"><span class="tag">WhatsApp orders</span><span class="tag">Abandoned cart</span><span class="tag">Replies EN/AR</span></div><a class="btn" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Order Shopify AI</a></article>
+<article class="card"><div class="price">$35 <small>from · Fiverr</small></div><h3>General AI Automation</h3><p>Automation for everyday business work: lead capture and scoring, FAQ chatbot, reply drafts, notifications, summaries and spreadsheet workflows.</p><ul><li>Basic: 1 workflow — $35 / 3 days</li><li>Standard: 3 workflows + chatbot — $75 / 5 days</li><li>Premium: 5 workflows + chatbot + replies — $150 / 7 days</li></ul><div class="tags"><span class="tag">Chatbots</span><span class="tag">Lead capture</span><span class="tag">CRM</span></div><a class="btn" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Order General AI</a></article>
+<article class="card"><h3>Shopify Product Listings</h3><p>Clean, ready-to-sell listings: titles, descriptions, tags, collections and bulk CSV preparation for faster catalogue work.</p><div class="tags"><span class="tag">Shopify</span><span class="tag">Bulk CSV</span><span class="tag">Collections</span></div><a class="btn ghost" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">See listing packages</a></article>
+<article class="card"><h3>Arabic Product Descriptions</h3><p>Native Arabic product copy for Gulf and MENA customers — clear, persuasive and ready for Shopify or Salla, with English versions when needed.</p><div class="tags"><span class="tag">Arabic native</span><span class="tag">English fluent</span><span class="tag">Gulf &amp; MENA</span></div><a class="btn ghost" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">See Arabic packages</a></article>
+</div><p class="sub" style="margin-top:18px">Supporting skills used inside these services: SEO keyword research, product photo retouching, Excel, Photoshop, Canva, WordPress and HTML/CSS.</p></section>
 
-    <section class="card" id="services">
-      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
-      <h2>Shopify listings</h2>
-      <p>Product upload &amp; optimization: titles, variants, pricing, collections and store organization.</p>
-      <div class="tags"><span class="tag">Shopify</span><span class="tag">Salla</span><span class="tag">Catalog</span></div>
-    </section>
+<section id="work"><div class="eyebrow">Proof</div><h2>Live work, organised by problem</h2><p class="sub">Start with the store case study, then try the automation closest to your business. Every link opens a working demo.</p>
+<article class="card case"><div class="eyebrow">Case study</div><h3>Lumière Jewellery — complete demo store</h3><p>529 unique products, EN/AR storefront, live gold-rate prices, karat / price / occasion collections, sort, SEO landing pages with sitemap, checkout order requests and WhatsApp float. A fictional brand built as proof — no real sales are claimed.</p><div class="tags"><span class="tag">529 products</span><span class="tag">EN / AR</span><span class="tag">Live gold rate</span><span class="tag">SEO pages</span></div><a class="btn" href="https://issamzedka.github.io/jewellery-store-demo/" target="_blank" rel="noopener">View the store →</a></article>
 
-    <section class="card">
-      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5h16v2"/><path d="M12 5v14"/><path d="M8 19h8"/></svg></div>
-      <h2>Arabic descriptions</h2>
-      <p>Native Arabic product copy that sells to Gulf &amp; MENA customers — clear, persuasive, SEO-ready.</p>
-      <div class="tags"><span class="tag">Arabic native</span><span class="tag">English fluent</span></div>
-    </section>
+<div class="group">Shopify &amp; selling</div><div class="grid3">
+<article class="card demo"><h3>WhatsApp Order Automation</h3><p>Order details → total + ready WhatsApp message EN/AR.</p><a href="https://issamzedka.github.io/whatsapp-order-automation/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>AI Product Listing Generator</h3><p>SEO title, meta, English + Arabic description and keywords.</p><a href="https://issamzedka.github.io/ai-listing-generator/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>Shopify CSV Generator</h3><p>Bulk products → Shopify import CSV with SEO fields.</p><a href="https://issamzedka.github.io/shopify-csv-generator/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>Invoice &amp; Order Automation</h3><p>Invoice, VAT, customer message and spreadsheet row.</p><a href="https://issamzedka.github.io/invoice-order-automation/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>SEO Keyword Cluster Tool</h3><p>Keyword clusters, page title and internal-link ideas.</p><a href="https://issamzedka.github.io/seo-keyword-tool/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>Warehouse Inventory Alerts</h3><p>Low-stock risk, reorder quantity and supplier alert.</p><a href="https://issamzedka.github.io/warehouse-inventory-alerts/" target="_blank" rel="noopener">Try demo →</a></article></div>
 
-    <section class="card">
-      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
-      <h2>SEO &amp; keywords</h2>
-      <p>Keyword research, competitor analysis, on-page optimization, meta titles &amp; descriptions, internal linking and ranking tracking — so your products get found on Google.</p>
-      <div class="tags"><span class="tag">Semrush</span><span class="tag">Ahrefs</span><span class="tag">Search Console</span><span class="tag">GA4</span></div>
-    </section>
+<div class="group">Customers &amp; sales</div><div class="grid3">
+<article class="card demo"><h3>AI Voice Agent</h3><p>Simulated call: booking, summary and human handoff.</p><a href="https://issamzedka.github.io/ai-voice-agent/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>Support Ticket Triage AI</h3><p>Priority, sentiment, SLA, team and EN/AR reply draft.</p><a href="https://issamzedka.github.io/support-ticket-triage/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>Customer Reply Generator</h3><p>Professional English + Arabic replies in seconds.</p><a href="https://issamzedka.github.io/customer-reply-generator/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>Lead Capture + CRM</h3><p>Lead score, pipeline stage and follow-up draft.</p><a href="https://issamzedka.github.io/lead-crm-automation/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>Real Estate Lead + Viewing</h3><p>Lead score, property match and viewing reminders.</p><a href="https://issamzedka.github.io/real-estate-lead-viewing/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>Multi-Agent Workflow</h3><p>CRM → Shopify → WhatsApp → Sheets with human approval.</p><a href="https://issamzedka.github.io/multi-agent-workflow/" target="_blank" rel="noopener">Try demo →</a></article></div>
 
-    <section class="card">
-      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.5-4.5L6 21"/></svg></div>
-      <h2>Product photo editing</h2>
-      <p>Background removal and retouching for clean, consistent product photos that convert.</p>
-      <div class="tags"><span class="tag">Photoshop</span><span class="tag">Canva</span></div>
-    </section>
+<div class="group">Operations &amp; logistics</div><div class="grid3">
+<article class="card demo"><h3>Shipment Tracking + Alerts</h3><p>Sea/land status, delay risk and EN/AR customer update.</p><a href="https://issamzedka.github.io/shipment-tracking-alerts/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>Customs Document AI</h3><p>Invoice vs packing list mismatch and risk check.</p><a href="https://issamzedka.github.io/customs-document-ai/" target="_blank" rel="noopener">Try demo →</a></article>
+<article class="card demo"><h3>Fleet Maintenance</h3><p>Service-due alerts for vehicles, drivers and workshop.</p><a href="https://issamzedka.github.io/fleet-maintenance-automation/" target="_blank" rel="noopener">Try demo →</a></article></div>
+</section>
 
-    <section class="card wide">
-      <h2>Why store owners work with me</h2>
-      <p>Sales and customer-service experience means I write listings from the buyer's point of view — answering objections before they happen, and making every product page easy to trust and easy to buy.</p>
-      <div class="tags"><span class="tag">Casablanca, Morocco</span><span class="tag">Remote worldwide</span><span class="tag">Fast communication</span></div>
-    </section>
+<section id="pricing"><div class="eyebrow">Pricing</div><h2>AI automation packages</h2><p class="sub">Fixed starting packages on Fiverr. Paid apps, API or AI usage fees are not included; customer-facing messages are approved by you before use.</p>
+<table><tr><th>Package</th><th>Shopify AI</th><th>General AI</th><th>Delivery</th></tr>
+<tr><td>Basic</td><td>$40 — 2 workflows + 10 product texts</td><td>$35 — 1 workflow</td><td>3 days</td></tr>
+<tr><td>Standard</td><td>$90 — 4 workflows + 25 texts</td><td>$75 — 3 workflows + chatbot</td><td>5 days</td></tr>
+<tr><td>Premium</td><td>$180 — 7 workflows + 50 texts</td><td>$150 — 5 workflows + chatbot + replies</td><td>7 days</td></tr></table>
+<div class="actions"><a class="btn" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Order on Fiverr — issam_zedka</a></div></section>
 
-    <section class="card wide">
-      <h2>AI automation</h2><p>Building AI automation workflows for product listings, SEO content, customer replies and repetitive e-commerce tasks — saving time while keeping quality high.</p><h2>Tools I work with</h2>
-      <p>Shopify, Semrush, Ahrefs, Google Analytics (GA4), Google Search Console, Excel, Photoshop, Canva, WordPress, HTML/CSS, GitHub and AI automation for e-commerce workflows, content and customer support.</p>
-      <div class="tags"><span class="tag">Semrush</span><span class="tag">Ahrefs</span><span class="tag">GA4</span><span class="tag">Search Console</span><span class="tag">Shopify</span><span class="tag">Photoshop</span><span class="tag">Canva</span><span class="tag">Excel</span></div>
-    </section>
+<section id="process"><div class="eyebrow">Process</div><h2>How we work</h2><div class="steps">
+<div class="card"><div class="n">1</div><h3>Brief</h3><p>You share the store, tools and the repetitive task costing you time.</p></div>
+<div class="card"><div class="n">2</div><h3>Plan</h3><p>I map the workflow and confirm scope, price and delivery before building.</p></div>
+<div class="card"><div class="n">3</div><h3>Build &amp; test</h3><p>Workflow built and checked on phone and desktop before delivery.</p></div>
+<div class="card"><div class="n">4</div><h3>Support</h3><p>You approve customer messages; I adjust tone and steps with you.</p></div></div></section>
 
-    <section class="card wide" id="ai-automation-services"> <h2>Shopify AI automation</h2> <div class="price">&#36;40 <span>on Fiverr</span></div> <p>AI workflows built for your Shopify store: product listings and descriptions, SEO content, customer-reply drafts and repetitive catalogue tasks, set up around your products, tone and process.</p> <div class="tags"><span class="tag">Shopify</span><span class="tag">ChatGPT</span><span class="tag">Make</span><span class="tag">Zapier</span><span class="tag">Product listings</span><span class="tag">Customer replies</span></div> <div class="service-actions"><a class="btn" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Order on Fiverr — issam_zedka</a></div> <p class="demo-links"><strong>Proof — live tool demos:</strong><br><a href="https://issamzedka.github.io/ai-listing-generator/" target="_blank" rel="noopener">AI Product Listing Generator</a> · <a href="https://issamzedka.github.io/shopify-csv-generator/" target="_blank" rel="noopener">Shopify CSV Generator</a> · <a href="https://issamzedka.github.io/customer-reply-generator/" target="_blank" rel="noopener">Customer Reply Generator</a> · <a href="https://issamzedka.github.io/seo-keyword-tool/" target="_blank" rel="noopener">SEO Keyword Cluster Tool</a></p> </section> <section class="card wide"> <h2>General AI automation</h2> <div class="price">&#36;35 <span>on Fiverr</span></div> <p>Custom AI automation for everyday business work beyond Shopify: content and research workflows, customer-message drafting, WhatsApp order handling, spreadsheet and data clean-up, and repetitive admin tasks.</p> <div class="tags"><span class="tag">ChatGPT</span><span class="tag">Make</span><span class="tag">Zapier</span><span class="tag">WhatsApp orders</span><span class="tag">Content workflows</span><span class="tag">Admin automation</span></div> <div class="service-actions"><a class="btn" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Order on Fiverr — issam_zedka</a></div> <p class="demo-links"><strong>Proof — live tool demos:</strong><br><a href="https://issamzedka.github.io/whatsapp-order-automation/" target="_blank" rel="noopener">WhatsApp Order Automation</a> · <a href="https://issamzedka.github.io/customer-reply-generator/" target="_blank" rel="noopener">Customer Reply Generator</a> · <a href="https://issamzedka.github.io/ai-listing-generator/" target="_blank" rel="noopener">AI Product Listing Generator</a> · <a href="https://issamzedka.github.io/seo-keyword-tool/" target="_blank" rel="noopener">SEO Keyword Cluster Tool</a></p> </section> <section class="card full"> <h2>Remote customer service &amp; call centre support</h2>
-      <p>English &amp; Arabic customer support for e-commerce and service teams — live chat, email and order support handled calmly, clearly and to KPI targets. Available immediately, open to rotating day, night, weekend and holiday shifts, based in Casablanca and ready for remote work.</p>
-      <div class="tags"><span class="tag">Live chat support</span><span class="tag">Email support</span><span class="tag">Order support</span><span class="tag">English &amp; Arabic</span><span class="tag">Rotating shifts</span><span class="tag">Available immediately</span></div>
-    </section>
+<section id="about"><div class="eyebrow">About</div><h2>Experience behind the automation</h2><div class="grid3">
+<div class="card"><h3>Al Fanan Jewellery · Dubai</h3><p><strong>2026 — Present.</strong> E-commerce &amp; digital marketing: Shopify operations, product photography, Arabic SEO, social media and online sales support.</p></div>
+<div class="card"><h3>Aspire LLC · Dubai</h3><p><strong>2023 — 2025.</strong> Customer service &amp; SEO: phone, email and messaging support, keyword research and on-page optimisation.</p></div>
+<div class="card"><h3>Jivox · Casablanca</h3><p><strong>2021 — 2023.</strong> SEO specialist: keyword and competitor research, meta optimisation, internal linking and ranking analysis.</p></div></div>
+<p class="sub" style="margin-top:18px">Tools: Shopify, Salla, WordPress, Semrush, Ahrefs, Google Search Console, GA4, Excel, Photoshop, Canva, HTML/CSS, GitHub and AI automation. Certifications: Google Ads Search, Google Analytics, Digital Marketing Strategy, WordPress, Canva. Based in Casablanca, working remotely in English and Arabic.</p></section>
 
-
-    <section class="card full">
-      <h2>Experience</h2>
-      <div class="steps exp-steps">
-        <div class="step"><div class="n">2026 — Present · Dubai, UAE</div><h3>E-commerce &amp; Digital Marketing</h3><p>Al Fanan Jewellery — Shopify operations, product photography, Arabic SEO &amp; translation, social media and online sales support.</p></div>
-        <div class="step"><div class="n">2023 — 2025 · Dubai, UAE</div><h3>Customer Service &amp; SEO Specialist</h3><p>Aspire LLC — phone, email &amp; messaging support, keyword research, on-page SEO and content optimization.</p></div>
-        <div class="step"><div class="n">2021 — 2023 · Casablanca, Morocco</div><h3>Junior SEO Specialist</h3><p>Jivox — keyword &amp; competitor research, meta optimization, internal linking and ranking analysis.</p></div>
-      </div>
-      <div class="tags"><span class="tag">Google Ads Search certified</span><span class="tag">Google Analytics certified</span><span class="tag">Digital Marketing Strategy</span><span class="tag">WordPress certified</span><span class="tag">Canva certified</span></div>
-    </section>
-
-
-    <section class="card full">
-      <section class="card full"><h2>Featured project — AI Product Listing Generator</h2><p>Interactive AI automation tool: generate Shopify SEO titles, meta descriptions and Arabic product descriptions in seconds.</p><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/ai-listing-generator/">Try the tool →</a></p></section>
-<h2>Featured project — Lumière Jewellery store</h2>
-      <p>A concept jewellery storefront I designed and built: SEO-optimized listings, English &amp; Arabic product descriptions, consistent product photography and a responsive shopping experience.</p>
-      <div class="tags"><span class="tag">E-commerce design</span><span class="tag">Arabic SEO</span><span class="tag">Product photography</span></div>
-      <p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/jewellery-store-demo/">View the store →</a></p>
-    </section>
-
-    <section class="card full"><h2>Featured project — SEO Keyword Cluster Tool</h2><p>Generate keyword clusters, page titles, Arabic keywords and internal-link ideas for any store category.</p><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/seo-keyword-tool/">Try the tool →</a></p></section>
-<section class="card full"><h2>Featured project — Customer Reply Generator</h2><p>AI automation for customer service: professional English + Arabic replies for delivery, price, returns and orders.</p><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/customer-reply-generator/">Try the tool →</a></p></section>
-<section class="card full"><h2>Featured project — WhatsApp Order Automation</h2><p>Turn store orders into ready WhatsApp messages: customer, product, total, city and address — automatic for boutiques and e-commerce stores.</p><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/whatsapp-order-automation/">Try the tool →</a></p></section>
-<section class="card full"><h2>Featured project — Shopify CSV Generator</h2><p>Generate a Shopify product import CSV: enter a product title, price and SKU, preview the CSV rows and download the file ready to import.</p><div class="tags"><span class="tag">Shopify</span><span class="tag">CSV import</span><span class="tag">Product listings</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/shopify-csv-generator/" target="_blank" rel="noopener">Try the tool →</a></p></section>
-<section class="card full"><h2>Featured project — Invoice &amp; Order Automation Tool</h2><p>Browser tool that turns order details into a clean, ready-to-send invoice — enter the customer, items, quantities and prices, and subtotal, VAT, delivery and grand total calculate automatically, with a ready-to-send customer message and a spreadsheet row. Print or save as PDF. Sample data is included, so you can see it work in one click.</p><div class="tags"><span class="tag">Invoicing</span><span class="tag">Order management</span><span class="tag">Automation</span><span class="tag">PDF / print</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/invoice-order-automation/" target="_blank" rel="noopener">Open live tool →</a></p></section><section class="card full"><h2>Featured project — Lead Capture + CRM Automation</h2><p>Capture a lead and watch the automation score it hot, warm or cold, drop it into the right CRM pipeline stage, and draft the follow-up email or WhatsApp message. Sample leads, pipeline value and CSV export included.</p><div class="tags"><span class="tag">Lead scoring</span><span class="tag">CRM pipeline</span><span class="tag">Follow-up drafts</span><span class="tag">CSV export</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/lead-crm-automation/" target="_blank" rel="noopener">Open live tool →</a></p></section> <section class="card full"><h2>Featured project — Support Ticket Triage</h2><p>Paste a customer ticket and instantly triage it: priority P1–P4, category, sentiment, SLA target and assigned team, with a ready-to-send English + Arabic reply draft, internal summary and next action. Sample tickets and ticket history included.</p><div class="tags"><span class="tag">Ticket triage</span><span class="tag">Priority P1–P4</span><span class="tag">EN/AR replies</span><span class="tag">SLA targets</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/support-ticket-triage/" target="_blank" rel="noopener">Open live tool →</a></p></section><section class="card full"><h2>Featured project — Fleet Maintenance Automation</h2><p>Track a vehicle fleet and instantly flag what is overdue, due soon or healthy — with estimated service cost, due dates and a ready-to-send driver and workshop alert. Sample vehicles included, with CSV export.</p><div class="tags"><span class="tag">Fleet maintenance</span><span class="tag">Service-due alerts</span><span class="tag">Cost estimates</span><span class="tag">CSV export</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/fleet-maintenance-automation/" target="_blank" rel="noopener">Open live tool →</a></p></section><section class="card full"><h2>Featured project — Warehouse Inventory Alerts</h2><p>Track warehouse stock and instantly flag what is out of stock, low or healthy — with reorder quantities, estimated reorder cost and a ready-to-send supplier order message. Sample products included, with CSV export.</p><div class="tags"><span class="tag">Inventory alerts</span><span class="tag">Reorder automation</span><span class="tag">Stock levels</span><span class="tag">CSV export</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/warehouse-inventory-alerts/" target="_blank" rel="noopener">Open live tool →</a></p></section><section class="card full"><h2>Featured project — Shipment Tracking + Alerts</h2><p>Sea and land shipments in one place: container/truck status, ETA risk timeline, delay-risk scoring and ready-to-send customer updates in English and Arabic — so delay alerts go out before customers chase you.</p><div class="tags"><span class="tag">Shipment tracking</span><span class="tag">Delay-risk alerts</span><span class="tag">ETA timeline</span><span class="tag">EN/AR updates</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/shipment-tracking-alerts/" target="_blank" rel="noopener">Open live tool →</a></p></section><section class="card full"><h2>Case study — Lumière Jewellery</h2><p>529 unique products, with sort, karat and price collections, 7 SEO landing pages + sitemap, live gold-rate prices, EN/AR content, checkout orders to Gmail and a WhatsApp float button.</p><div class="tags"><span class="tag">529 unique products</span><span class="tag">7 SEO landing pages + sitemap</span><span class="tag">Live gold-rate prices</span><span class="tag">EN/AR</span><span class="tag">Checkout orders to Gmail</span><span class="tag">WhatsApp float</span><span class="tag">Sort / karat / price collections</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/jewellery-store-demo/" target="_blank" rel="noopener">View the store →</a></p></section>
-<section class="card full"><h2>Featured project — Real Estate Lead + Viewing Automation</h2><p>Interactive property automation demo: capture buyer and renter enquiries, score intent, match listings, book viewings and prepare agent follow-up in English and Arabic.</p><div class="tags"><span class="tag">Real estate</span><span class="tag">Lead scoring</span><span class="tag">Viewing booking</span><span class="tag">EN/AR follow-up</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/real-estate-lead-viewing/">Try the live demo →</a></p></section><section class="card full"><h2>What clients get</h2><p>Results you can check, not promises: a live mobile-first storefront customers can open on their phone, SEO product pages with a sitemap that search engines can index, English and Arabic product copy, a cart and WhatsApp ordering path from product to enquiry, and fast static hosting. No testimonials here — every claim links to a working demo below that you can test yourself.</p><div class="tags"><span class="tag">Mobile-first storefront</span><span class="tag">SEO product pages + sitemap</span><span class="tag">EN + Arabic copy</span><span class="tag">Cart + WhatsApp ordering</span><span class="tag">Fast static hosting</span></div></section>
-<section class="card full"><h2>Featured project — AI Voice Agent</h2><p>A customer call is transcribed, understood and answered in real time, with the appointment booked, the lead qualified and a summary saved to the CRM. Try a sample call, copy the transcript or export the summary as CSV.</p><div class="tags"><span class="tag">Voice AI</span><span class="tag">Call transcription</span><span class="tag">Appointment booking</span><span class="tag">CRM summary</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/ai-voice-agent/" target="_blank" rel="noopener">Open live tool →</a></p></section> <section class="card full"><h2>Featured project — Multi-Agent Workflow</h2><p>An orchestrator coordinates CRM, Shopify, WhatsApp and Sheets agents, with transparent execution logs and human approval before anything is sent. Trigger an event and watch each agent complete its step.</p><div class="tags"><span class="tag">Multi-agent</span><span class="tag">Orchestration</span><span class="tag">Execution logs</span><span class="tag">Human approval</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/multi-agent-workflow/" target="_blank" rel="noopener">Open live tool →</a></p></section> <section class="card full"><h2>Featured project — Customs Document AI</h2><p>An invoice is extracted, HS codes are suggested and a customs declaration is prepared, with compliance flags for missing documents and approval before filing. Export the declaration as CSV.</p><div class="tags"><span class="tag">Customs</span><span class="tag">Document AI</span><span class="tag">HS codes</span><span class="tag">Compliance checks</span></div><p style="margin-top:16px"><a class="btn ghost" href="https://issamzedka.github.io/customs-document-ai/" target="_blank" rel="noopener">Open live tool →</a></p></section> <section class="card full"><h2>Live demo links</h2><p>Open each demo on your phone and try the product, cart and WhatsApp flow:</p><p><a href="https://issamzedka.github.io/jewellery-store-demo/">Lumière Jewellery store demo</a></p><p><a href="https://issamzedka.github.io/ai-listing-generator/">AI Product Listing Generator</a></p><p><a href="https://issamzedka.github.io/seo-keyword-tool/">SEO Keyword Cluster Tool</a></p><p><a href="https://issamzedka.github.io/customer-reply-generator/">Customer Reply Generator</a></p><p><a href="https://issamzedka.github.io/whatsapp-order-automation/">WhatsApp Order Automation</a></p><p><a href="https://issamzedka.github.io/shopify-csv-generator/">Shopify CSV Generator</a></p><p><a href="https://issamzedka.github.io/invoice-order-automation/">Invoice &amp; Order Automation Tool</a></p><p><a href="https://issamzedka.github.io/lead-crm-automation/">Lead Capture + CRM Automation</a></p><p><a href="https://issamzedka.github.io/support-ticket-triage/" target="_blank" rel="noopener">Support Ticket Triage</a></p><p><a href="https://issamzedka.github.io/fleet-maintenance-automation/" target="_blank" rel="noopener">Fleet Maintenance Automation</a></p><p><a href="https://issamzedka.github.io/warehouse-inventory-alerts/" target="_blank" rel="noopener">Warehouse Inventory Alerts</a></p><p><a href="https://issamzedka.github.io/shipment-tracking-alerts/" target="_blank" rel="noopener">Shipment Tracking + Alerts</a></p><p><a href="https://issamzedka.github.io/real-estate-lead-viewing/">Real Estate Lead + Viewing Automation</a></p><p><a href="https://issamzedka.github.io/ai-voice-agent/">AI Voice Agent</a></p><p><a href="https://issamzedka.github.io/multi-agent-workflow/">Multi-Agent Workflow</a></p><p><a href="https://issamzedka.github.io/customs-document-ai/">Customs Document AI</a></p><p><a href="https://issamzedka.github.io/issam-services/">This portfolio</a></p></section>
-<section class="card process" id="process">
-      <h2>How it works</h2>
-      <div class="steps">
-        <div class="step"><div class="n">01</div><h3>Brief</h3><p>You share your store, products and goals.</p></div>
-        <div class="step"><div class="n">02</div><h3>Plan</h3><p>I confirm scope, timeline and price — no surprises.</p></div>
-        <div class="step"><div class="n">03</div><h3>Delivery</h3><p>Listings, copy or photos delivered ready to publish.</p></div>
-        <div class="step"><div class="n">04</div><h3>Support</h3><p>Revisions and follow-up until you're satisfied.</p></div>
-      </div>
-    </section>
-
-    <section class="card cta">
-      <h2>Let's make your store ready to sell.</h2>
-      <p>Tell me about your products and I'll reply with a clear plan and timeline.</p>
-      <a class="btn" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Message me on Fiverr</a>
-    </section>
-  </main>
-
-  <footer>
-    <div>© Issam — Shopify &amp; E-commerce Specialist</div>
-    <div><a href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Fiverr</a> · <a href="https://github.com/IssamZedKa" target="_blank" rel="noopener">GitHub</a></div>
-  </footer>
-</div>
-</body>
-</html>
+<div class="cta"><h2>Ready to automate one painful task?</h2><p class="sub" style="margin:auto auto 20px">Start with one workflow, see it working, then expand. Message me on Fiverr with your store and the task you repeat every day.</p><a class="btn" href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Work with me on Fiverr</a></div>
+</main>
+<footer><div class="wrap"><span>Issam · ZedKa Automation — AI automation for Shopify &amp; business</span><span><a href="https://www.fiverr.com/issam_zedka" target="_blank" rel="noopener">Fiverr</a> · <a href="https://github.com/IssamZedKa" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+</body></html>
